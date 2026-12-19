@@ -1,7 +1,7 @@
 # Modelo de calidade para recursos educativos dixitais de Tecnoloxía (MCRT)
 
 **Autora:** Susana Oubiña Falcón · IES da Illa de Arousa
-**Versión:** 1.0 (decembro de 2026)
+**Versión:** 1.1 (decembro de 2026)
 **Licenza:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.gl)
 
 Rúbrica para avaliar, seleccionar e mellorar recursos educativos dixitais de Tecnoloxía e Dixitalización na ESO: titoriais, prácticas de robótica, contidos interactivos (H5P), simuladores, cursos en Moodle e repositorios de código.
@@ -145,13 +145,66 @@ Copia esta táboa para cada recurso.
 
 ## 5. Aplicación aos meus recursos
 
-> **Pendente.** Esta sección recolle a aplicación da rúbrica aos recursos propios e as melloras que se fixeron a partir dela.
+Primeira aplicación do modelo (decembro de 2026) a tres recursos propios de distinto tipo: un curso en Moodle, unha aplicación web e un simulador.
 
-| Recurso | Puntuación | Bloqueantes | Melloras feitas |
+### 5.1 Resumo
+
+| Recurso | Puntuación | Bloqueantes | Resultado |
 |---|---|---|---|
-| Curso «Robótica Polos Creativos» (aula virtual do IES) | | | |
-| Simulación do eclipse (GitHub) | | | |
-| Pitágoras: hidráulica e fluídos (GitHub) | | | |
+| [Curso «Robótica Polos Creativos»](https://centros.edu.xunta.gal/iesillaarousa/aulavirtual/course/view.php?id=809) (Moodle) | 41 / 56 (73 %) | Ningún | Bo recurso. |
+| [Guía do eclipse do Castro Carboeiro](https://github.com/susanaoubina/eclipse) (web) | 44 / 56 (79 %) | Ningún | Bo recurso. |
+| [La Copa de Pitágoras](https://github.com/susanaoubina/pitagoras) (simulador) | 40 / 52 (77 %) | Ningún (C3 non aplicable) | Bo recurso. |
+
+### 5.2 Puntuacións
+
+| Criterio | Polos Creativos | Eclipse | Pitágoras |
+|---|---|---|---|
+| A1. Aliñamento curricular | 2 | 2 | 2 |
+| A2. Rigor do contido | 3 | 4 | 4 |
+| A3. Aprendizaxe activa | 3 | 2 | 3 |
+| A4. Atención á diversidade | 3 | 2 | 3 |
+| B1. Funcionamento | 3 | 4 | 4 |
+| B2. Reutilización e portabilidade | 3 | 4 | 4 |
+| B3. Accesibilidade | 3 | 2 | 2 |
+| C1. Viabilidade co equipamento | 3 | 3 | 4 |
+| C2. Reproducibilidade | 3 | 4 | 3 |
+| C3. Seguridade ⚠️ | 3 | 4 | N/A |
+| C4. Actualización | 2 | 3 | 2 |
+| D1. Licenza e autoría | 4 | 4 | 3 |
+| D2. Datos e IA ⚠️ | 3 | 3 | 3 |
+| D3. Lingua | 3 | 3 | 3 |
+| **Total** | **41 / 56** | **44 / 56** | **40 / 52** |
+
+### 5.3 Observacións por recurso
+
+**Curso «Robótica Polos Creativos»**
+- Puntos fortes: organizado arredor do equipamento real da dotación de Polos Creativos (C1); prácticas para construír e programar (A3); cada material propio está identificado e o alleo ten créditos (D1 = 4).
+- A cámara HuskyLens procesa as imaxes no propio dispositivo e o curso non pide contas ao alumnado (D2 = 3). Para chegar a 4 faltaría explicar como decide a IA e os seus límites.
+- Seguridade (C3 = 3): o titorial de Mr Beam e a presentación da cortadora láser inclúen as normas de seguridade. Para chegar a 4 faltaría unha páxina común con normas de taller e quen pode usar cada máquina, tamén para a impresora 3D.
+- Accesibilidade (B3 = 3): as imaxes do curso teñen texto alternativo.
+- Debilidades: non indica as competencias específicas do currículo (A1); a maioría dos materiais non teñen data nin versión do software (C4).
+
+**Guía do eclipse do Castro Carboeiro**
+- Puntos fortes: seguridade exemplar, con gafas certificadas ISO 12312-2 e instrucións para cada fase (C3 = 4); un só ficheiro HTML que funciona no móbil sen instalar nada (B1, B2, C2); datos dun fenómeno real e próximo, con fontes públicas (IGN, MeteoGalicia) (A2).
+- Debilidades: é sobre todo un recurso de consulta, con pouca actividade para o alumnado (A3); non está en galego (D3); o evento xa pasou, polo que para seguir usándoo habería que reformulalo como estudo de caso.
+
+**La Copa de Pitágoras**
+- Puntos fortes: física rigorosa (Pascal, Bernoulli, Torricelli) a partir dun obxecto histórico (A2); simulación con deslizador para predicir cando se activa o sifón (A3); dous formatos, animación e póster, con versión para móbil (A4).
+- Debilidades: as animacións en *canvas* non teñen descrición para lectores de pantalla (B3); non hai guía para construír unha copa real, por exemplo coa impresora 3D (C2); só ten o ano de creación (C4).
+
+### 5.4 Melloras que propón a rúbrica
+
+Os criterios con 1 ou 2 marcan o que hai que corrixir primeiro:
+
+| Prioridade | Mellora | Recursos |
+|---|---|---|
+| 1 | Indicar as competencias específicas e os criterios de avaliación de Tecnoloxía e Dixitalización (A1). | Os tres |
+| 2 | Engadir descricións accesibles das páxinas e das animacións (B3). | Eclipse, Pitágoras |
+| 3 | Indicar a data e a versión do software ou firmware de cada material (C4). | Polos Creativos, Pitágoras |
+| 4 | Ofrecer versión en galego (D3). | Eclipse, Pitágoras |
+| 5 | Unificar as normas de seguridade nunha páxina común de taller, incluída a impresora 3D (C3). | Polos Creativos |
+
+**Mellora xa feita a partir da rúbrica:** no curso de Polos Creativos marcouse a autoría de cada material propio e o material alleo con créditos, e retiráronse da versión pública as páxinas con contrasinais (criterios D1 e D2).
 
 ---
 
